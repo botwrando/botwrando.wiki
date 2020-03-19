@@ -1,4 +1,4 @@
-Welcome to the botwrando wiki!
+# Todo
 
 ### Must
 * Download splits after run (investigate LiveSplit format)
